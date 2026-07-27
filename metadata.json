@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Y.S. Babu Trust Clinic",
+  "description": "Best Natural Fertility Clinic in Vijayawada - Evidence-based natural pregnancy & infertility care by Dr. Yakkati Sudhakar Babu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

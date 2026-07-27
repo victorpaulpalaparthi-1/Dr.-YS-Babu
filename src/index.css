@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    color: #2D2D2D;
+    background-color: #FDFCFB;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: 'Plus Jakarta Sans', 'Manrope', sans-serif;
+  }
+
+  .font-display {
+    font-family: 'Manrope', sans-serif;
+  }
+
+  .font-poppins {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+/* Custom Utilities for Aesthetic Polish - Sleek Interface Theme */
+.bg-warm-canvas {
+  background-color: #FDFCFB;
+}
+
+.bg-lavender-subtle {
+  background-color: #F5F3FF;
+}
+
+.bg-lavender-soft {
+  background-color: #EDE9FE;
+}
+
+.text-charcoal {
+  color: #2D2D2D;
+}
+
+.text-charcoal-muted {
+  color: #525252;
+}
+
+.text-sleek-purple {
+  color: #582C83;
+}
+
+.gradient-purple-btn {
+  background: linear-gradient(135deg, #582C83 0%, #7C3AED 100%);
+  box-shadow: 0 10px 25px -5px rgba(88, 44, 131, 0.3);
+}
+
+.gradient-purple-btn:hover {
+  background: linear-gradient(135deg, #48236E 0%, #6D28D9 100%);
+  box-shadow: 0 15px 30px -5px rgba(88, 44, 131, 0.45);
+}
+
+.gradient-green-btn {
+  background: linear-gradient(135deg, #22C55E 0%, #15803D 100%);
+  box-shadow: 0 10px 25px -5px rgba(34, 197, 94, 0.3);
+}
+
+.gradient-purple-text {
+  background: linear-gradient(135deg, #582C83 0%, #7C3AED 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Soft Blob Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(3deg); }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.05); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s ease-in-out infinite;
+}
+
+/* Glassmorphism & Soft Shadows */
+.card-shadow-sm {
+  box-shadow: 0 4px 20px -2px rgba(88, 44, 131, 0.06);
+}
+
+.card-shadow-md {
+  box-shadow: 0 12px 35px -4px rgba(88, 44, 131, 0.08), 0 4px 12px -2px rgba(0, 0, 0, 0.03);
+}
+
+.card-shadow-lg {
+  box-shadow: 0 20px 50px -6px rgba(88, 44, 131, 0.12), 0 8px 20px -4px rgba(0, 0, 0, 0.04);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F3FF;
+}
+::-webkit-scrollbar-thumb {
+  background: #DDD6FE;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #582C83;
+}
+
+

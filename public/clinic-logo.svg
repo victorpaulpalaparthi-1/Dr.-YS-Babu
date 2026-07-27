@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 140" width="650" height="140">
+  <defs>
+    <style>
+      .brand-title {
+        font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+        font-weight: 800;
+        font-size: 38px;
+        fill: #582C83;
+        letter-spacing: -0.5px;
+      }
+      .brand-subtitle {
+        font-family: 'Inter', -apple-system, sans-serif;
+        font-weight: 700;
+        font-size: 13px;
+        fill: #6B7280;
+        letter-spacing: 3.5px;
+      }
+    </style>
+  </defs>
+
+  <!-- Left Emblem Group (Scaling down 1000x1000 to fit in 120x120 at offset x=10, y=10) -->
+  <g transform="translate(10, 10) scale(0.12)">
+    <!-- Red Heart Above Baby -->
+    <path d="M 528 120 C 490 80 430 120 430 170 C 430 230 528 290 528 290 C 528 290 626 230 626 170 C 626 120 566 80 528 120 Z" fill="#DC2626" />
+    
+    <!-- Father (Left Profile) -->
+    <path d="
+      M 210 950
+      C 190 880 140 780 100 700
+      C 50 600 30 520 40 450
+      C 60 350 140 220 230 160
+      C 320 100 450 90 510 140
+      C 525 152 515 170 495 165
+      C 440 150 330 160 260 220
+      C 190 280 130 390 120 480
+      C 110 550 130 620 180 720
+      C 220 800 270 900 280 970
+      C 285 990 220 970 210 950 Z" fill="#1C1917" />
+    
+    <!-- Father's Head, Kiss & Arm Contour -->
+    <path d="
+      M 510 140
+      C 490 180 460 240 420 300
+      C 400 330 390 340 410 350
+      C 440 365 480 380 500 385
+      C 480 400 460 410 462 430
+      C 465 450 490 455 475 475
+      C 450 505 400 520 360 535
+      C 280 565 210 640 200 680
+      C 190 720 240 820 260 860
+      C 280 900 390 760 460 660
+      C 500 600 520 550 520 500
+      C 520 470 480 460 500 435
+      C 515 415 538 420 520 395
+      C 500 370 450 355 430 340
+      C 450 300 480 240 505 185
+      C 515 160 525 125 510 140 Z" fill="#1C1917" />
+
+    <!-- Baby (Center Profile) -->
+    <path d="
+      M 480 380
+      C 470 300 520 240 580 245
+      C 640 250 670 300 660 370
+      C 650 440 600 480 530 470
+      C 500 465 482 415 480 380 Z" fill="none" stroke="#1C1917" stroke-width="24" stroke-linecap="round" />
+    
+    <!-- Baby Eyes & Smile -->
+    <path d="M 520 370 C 530 355 545 355 555 370" fill="none" stroke="#1C1917" stroke-width="14" stroke-linecap="round" />
+    <path d="M 580 375 C 590 360 605 360 615 375" fill="none" stroke="#1C1917" stroke-width="14" stroke-linecap="round" />
+    <path d="M 550 415 C 565 430 585 430 600 415" fill="none" stroke="#1C1917" stroke-width="12" stroke-linecap="round" />
+
+    <!-- Baby Body Contour -->
+    <path d="
+      M 490 470
+      C 450 500 410 560 405 600
+      C 400 630 440 635 470 610
+      C 510 580 550 520 560 480 Z" fill="#1C1917" />
+
+    <!-- Mother (Right Profile & Long Flowing Hair) -->
+    <path d="
+      M 780 140
+      C 680 130 600 190 595 270
+      C 590 310 610 350 635 400
+      C 650 430 680 470 700 490
+      C 650 530 580 590 510 670
+      C 450 730 390 800 385 860
+      C 380 920 440 990 540 1020
+      C 640 1050 780 960 830 850
+      C 890 730 930 580 910 470
+      C 890 370 860 280 930 190
+      C 945 170 925 145 905 160
+      C 830 210 800 320 810 410
+      C 820 510 790 640 730 740
+      C 680 820 590 900 510 870
+      C 450 840 435 780 470 720
+      C 530 620 620 550 700 480
+      C 740 445 715 395 685 360
+      C 650 320 620 270 625 220
+      C 630 160 690 120 780 125
+      C 795 128 795 138 780 140 Z" fill="#1C1917" />
+  </g>
+
+  <!-- Divider Line -->
+  <line x1="145" y1="25" x2="145" y2="115" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Clinic Brand Name & Subtitle -->
+  <text x="165" y="72" class="brand-title">Dr. Y.S. Babu</text>
+  <text x="165" y="100" class="brand-subtitle">TRUST CLINIC &amp; FERTILITY CENTRE</text>
+</svg>
