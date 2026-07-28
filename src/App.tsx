@@ -9,7 +9,7 @@ import { TreatmentJourney } from './components/TreatmentJourney';
 import { SuccessStoriesSection } from './components/SuccessStoriesSection';
 import { AwardsSection } from './components/AwardsSection';
 import { DoctorBioSection } from './components/DoctorBioSection';
-import { PatientEducationSection } from './components/PatientEducationSection';
+import { YouTubeLatestSection } from './components/YouTubeLatestSection';
 import { FAQSection } from './components/FAQSection';
 import { FinalCTASection } from './components/FinalCTASection';
 import { Footer } from './components/Footer';
@@ -23,8 +23,6 @@ import { MediaCoveragePage } from './pages/MediaCoveragePage';
 import { BooksPage } from './pages/BooksPage';
 import { PatientJourneyPage } from './pages/PatientJourneyPage';
 import { OutstationPatientsPage } from './pages/OutstationPatientsPage';
-import { BlogHomePage } from './pages/BlogHomePage';
-import { BlogArticlePage } from './pages/BlogArticlePage';
 import { FaqPage } from './pages/FaqPage';
 import { ContactUsPage } from './pages/ContactUsPage';
 import { BookAppointmentPage } from './pages/BookAppointmentPage';
@@ -39,7 +37,6 @@ import { Treatment } from './types';
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState<string>('home');
-  const [activeArticleSlug, setActiveArticleSlug] = useState<string>('pcos-natural-pregnancy-without-ivf');
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [selectedTreatment, setSelectedTreatment] = useState<Treatment | null>(null);
   const [appointmentConcern, setAppointmentConcern] = useState<string>('');
@@ -57,7 +54,6 @@ export default function App() {
         'books', 
         'patient-journey', 
         'outstation-patients',
-        'blog',
         'faqs-page',
         'contact-us',
         'book-appointment',
@@ -67,11 +63,7 @@ export default function App() {
         'terms-and-conditions',
         'medical-disclaimer'
       ];
-      if (hash && hash.startsWith('blog/')) {
-        const slug = hash.replace('blog/', '');
-        setActiveArticleSlug(slug);
-        setCurrentPage('blog-article');
-      } else if (hash && (validPages.includes(hash) || TREATMENT_DETAILS_DATA[hash])) {
+      if (hash && (validPages.includes(hash) || TREATMENT_DETAILS_DATA[hash])) {
         setCurrentPage(hash);
       } else if (!hash || hash.startsWith('why-choose') || hash.startsWith('journey') || hash.startsWith('testimonials') || hash.startsWith('faqs') || hash.startsWith('awards')) {
         setCurrentPage('home');
@@ -84,15 +76,8 @@ export default function App() {
   }, []);
 
   const handleNavigatePage = (pageId: string) => {
-    if (pageId.startsWith('blog/')) {
-      const slug = pageId.replace('blog/', '');
-      setActiveArticleSlug(slug);
-      setCurrentPage('blog-article');
-      window.location.hash = pageId;
-    } else {
-      setCurrentPage(pageId);
-      window.location.hash = pageId;
-    }
+    setCurrentPage(pageId);
+    window.location.hash = pageId;
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -179,27 +164,6 @@ export default function App() {
       return (
         <OutstationPatientsPage
           onBookAppointment={(concern) => handleOpenAppointment(undefined, concern || 'Outstation Consultation')}
-          onNavigatePage={handleNavigatePage}
-        />
-      );
-    }
-
-    if (currentPage === 'blog') {
-      return (
-        <BlogHomePage
-          onSelectArticle={(slug) => handleNavigatePage(`blog/${slug}`)}
-          onBookAppointment={(concern) => handleOpenAppointment(undefined, concern || 'Blog Consultation')}
-          onNavigatePage={handleNavigatePage}
-        />
-      );
-    }
-
-    if (currentPage === 'blog-article') {
-      return (
-        <BlogArticlePage
-          articleSlug={activeArticleSlug}
-          onNavigateBlog={(slug) => handleNavigatePage(`blog/${slug}`)}
-          onBookAppointment={(concern) => handleOpenAppointment(undefined, concern)}
           onNavigatePage={handleNavigatePage}
         />
       );
@@ -318,8 +282,8 @@ export default function App() {
         {/* 9. Meet Dr. Y.S. Babu (Doctor Spotlight) */}
         <DoctorBioSection onBookAppointment={() => handleOpenAppointment()} />
 
-        {/* 10. Patient Education Centre */}
-        <PatientEducationSection onBookAppointment={() => handleOpenAppointment()} />
+        {/* 10. Latest from Our YouTube Channel */}
+        <YouTubeLatestSection />
 
         {/* 11. Frequently Asked Questions Accordion */}
         <FAQSection />
@@ -331,7 +295,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF8FC] text-[#1F192F] font-sans relative selection:bg-[#582C83] selection:text-white">
+    <div className="min-h-screen bg-[#FAF8FC] text-[#1F192F] font-sans relative selection:bg-[#582C83] selection:text-white overflow-x-hidden w-full max-w-full">
       {/* Top Header & Navigation */}
       <Navbar
         currentPage={currentPage}

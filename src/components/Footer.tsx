@@ -59,7 +59,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigatePage }) => {
               <li><button onClick={() => handleLinkClick('treatments-overview')} className="hover:text-white transition-colors cursor-pointer text-left">Treatments Catalogue</button></li>
               <li><button onClick={() => handleLinkClick('patient-journey')} className="hover:text-white transition-colors cursor-pointer text-left">Patient Journey</button></li>
               <li><button onClick={() => handleLinkClick('success-stories')} className="hover:text-white transition-colors cursor-pointer text-left">Success Stories</button></li>
-              <li><button onClick={() => handleLinkClick('blog')} className="hover:text-white transition-colors cursor-pointer text-left">Fertility Blog & Magazine</button></li>
               <li><button onClick={() => handleLinkClick('faqs-page')} className="hover:text-white transition-colors cursor-pointer text-left">Frequently Asked Questions</button></li>
               <li><button onClick={() => handleLinkClick('contact-us')} className="hover:text-white transition-colors cursor-pointer text-left">Contact Us</button></li>
               <li><button onClick={() => handleLinkClick('book-appointment')} className="hover:text-white transition-colors cursor-pointer text-left">Book Appointment</button></li>

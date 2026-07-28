@@ -157,13 +157,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onBookAppointment, currentPage =
             </button>
 
             <button
-              onClick={() => handleNavClick('blog')}
-              className={`hover:text-[#582C83] transition-colors py-2 relative cursor-pointer ${currentPage === 'blog' || currentPage === 'blog-article' ? 'text-[#582C83] font-bold' : ''}`}
-            >
-              Blog
-            </button>
-
-            <button
               onClick={() => handleNavClick('faqs-page')}
               className={`hover:text-[#582C83] transition-colors py-2 relative cursor-pointer ${currentPage === 'faqs-page' ? 'text-[#582C83] font-bold' : ''}`}
             >
@@ -292,6 +285,22 @@ export const Navbar: React.FC<NavbarProps> = ({ onBookAppointment, currentPage =
                   className="flex items-center justify-between px-4 py-3 rounded-2xl text-base font-semibold text-[#1F192F] hover:bg-purple-50 hover:text-[#6D28D9] transition-colors min-h-[48px] text-left cursor-pointer"
                 >
                   <span>Success Stories</span>
+                  <ChevronRight className="w-4 h-4 text-purple-300" />
+                </button>
+
+                <button
+                  onClick={() => handleNavClick('faqs-page')}
+                  className="flex items-center justify-between px-4 py-3 rounded-2xl text-base font-semibold text-[#1F192F] hover:bg-purple-50 hover:text-[#6D28D9] transition-colors min-h-[48px] text-left cursor-pointer"
+                >
+                  <span>Frequently Asked Questions</span>
+                  <ChevronRight className="w-4 h-4 text-purple-300" />
+                </button>
+
+                <button
+                  onClick={() => handleNavClick('contact-us')}
+                  className="flex items-center justify-between px-4 py-3 rounded-2xl text-base font-semibold text-[#1F192F] hover:bg-purple-50 hover:text-[#6D28D9] transition-colors min-h-[48px] text-left cursor-pointer"
+                >
+                  <span>Contact Us</span>
                   <ChevronRight className="w-4 h-4 text-purple-300" />
                 </button>
 

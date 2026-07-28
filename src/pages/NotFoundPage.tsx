@@ -25,7 +25,7 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchQuery.trim()) {
-      onNavigatePage('blog');
+      onNavigatePage('treatments-overview');
     }
   };
 

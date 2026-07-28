@@ -72,7 +72,7 @@ export const MedicalDisclaimerPage: React.FC<MedicalDisclaimerPageProps> = ({
           </h2>
 
           <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-sans">
-            All text, medical articles, blog posts, video explainer transcripts, and case studies published on <span className="font-bold text-[#582C83]">drysbabutrustclinic.com</span> are provided exclusively for general patient education and awareness regarding evidence-based allopathic natural fertility care.
+            All text, medical articles, video explainer transcripts, and case studies published on <span className="font-bold text-[#582C83]">drysbabutrustclinic.com</span> are provided exclusively for general patient education and awareness regarding evidence-based allopathic natural fertility care.
           </p>
 
           <p className="text-xs sm:text-sm text-gray-600 leading-relaxed font-sans">

@@ -132,12 +132,14 @@ export const ThankYouPage: React.FC<ThankYouPageProps> = ({ onNavigatePage }) =>
         <div className="pt-6 border-t border-purple-100 space-y-3 max-w-xl mx-auto">
           <div className="text-xs font-bold text-gray-500">Explore Helpful Resources While You Wait:</div>
           <div className="flex flex-wrap justify-center gap-3 text-xs font-bold">
-            <button 
-              onClick={() => onNavigatePage('blog')} 
-              className="text-[#582C83] hover:underline"
+            <a 
+              href="https://www.youtube.com/@yakkatihub"
+              target="_blank"
+              rel="noopener noreferrer" 
+              className="text-[#582C83] hover:underline flex items-center gap-1"
             >
-              Read Fertility Magazine
-            </button>
+              <span>Watch YouTube Channel</span>
+            </a>
             <span>•</span>
             <button 
               onClick={() => onNavigatePage('success-stories')} 
