@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drysbabutrustclinic.com/sitemap.xml

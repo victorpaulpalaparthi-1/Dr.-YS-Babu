@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/clinic-logo.png" />
+
+  <title>Treatments Catalogue | Dr. Y.S. Babu Trust Clinic Vijayawada</title>
+  <meta name="title" content="Treatments Catalogue | Dr. Y.S. Babu Trust Clinic Vijayawada" />
+  <meta name="description" content="Explore evidence-based natural fertility treatments in Vijayawada: PCOS reversal, tubal blockage care, oligospermia treatment, azoospermia, varicocele & repeated IVF failure support." />
+  <link rel="canonical" href="https://drysbabutrustclinic.com/treatments.html" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#FAF8FC] text-[#1F192F] font-sans relative">
+
+  <!-- Header -->
+  <div class="bg-[#1F192F] text-white text-xs sm:text-sm py-2 px-4 sm:px-8">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <span class="text-purple-200 text-xs">Dr. Y.S. Babu Trust Clinic • Prasadampadu, Vijayawada</span>
+      <a href="tel:+917095346063" class="text-white hover:text-purple-300 font-medium">+91 70953 46063</a>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-50 w-full">
+    <nav class="w-full bg-white/80 backdrop-blur-md py-4 border-b border-purple-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#582C83] to-[#3B1C5A] flex items-center justify-center text-white font-serif font-bold text-xl">YSB</div>
+          <div>
+            <span class="font-serif font-bold text-lg sm:text-xl text-[#1F192F] block">Dr. Y.S. Babu</span>
+            <span class="text-[11px] font-semibold text-[#582C83] uppercase block">Trust Clinic • Vijayawada</span>
+          </div>
+        </a>
+
+        <div class="hidden lg:flex items-center gap-6 text-xs sm:text-sm font-semibold text-gray-700">
+          <a href="index.html" class="hover:text-[#582C83]">Home</a>
+          <a href="about.html" class="hover:text-[#582C83]">About Dr. Babu</a>
+          <a href="treatments.html" class="text-[#582C83] font-bold">Treatments</a>
+          <a href="patient-journey.html" class="hover:text-[#582C83]">Patient Journey</a>
+          <a href="success-stories.html" class="hover:text-[#582C83]">Success Stories</a>
+          <a href="faq.html" class="hover:text-[#582C83]">FAQ</a>
+          <a href="contact.html" class="hover:text-[#582C83]">Contact Us</a>
+        </div>
+
+        <div class="hidden lg:flex items-center gap-3">
+          <button onclick="openAppointmentModal('Treatments Consultation')" class="gradient-purple-btn text-white text-xs font-bold px-6 py-2.5 rounded-full shadow-lg min-h-[48px]">Book Appointment</button>
+        </div>
+
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-[#1F192F]" aria-label="Toggle Navigation Menu"><i data-lucide="menu" class="w-6 h-6"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="lg:hidden fixed inset-0 z-50 bg-[#1F192F]/60 backdrop-blur-sm hidden">
+    <div class="fixed inset-y-0 right-0 w-full max-w-sm bg-white p-6 flex flex-col justify-between">
+      <div class="space-y-4">
+        <div class="flex items-center justify-between border-b pb-4">
+          <span class="font-serif font-bold text-lg">Dr. Y.S. Babu Clinic</span>
+          <button id="mobile-menu-close" class="p-2" aria-label="Close menu"><i data-lucide="x" class="w-6 h-6"></i></button>
+        </div>
+        <a href="index.html" class="block py-2 font-semibold">Home</a>
+        <a href="about.html" class="block py-2 font-semibold">About Dr. Babu</a>
+        <a href="treatments.html" class="block py-2 font-semibold text-[#582C83]">Treatments</a>
+        <a href="patient-journey.html" class="block py-2 font-semibold">Patient Journey</a>
+        <a href="success-stories.html" class="block py-2 font-semibold">Success Stories</a>
+        <a href="faq.html" class="block py-2 font-semibold">FAQ</a>
+        <a href="contact.html" class="block py-2 font-semibold">Contact Us</a>
+      </div>
+      <button onclick="closeMobileDrawer(); openAppointmentModal();" class="w-full gradient-purple-btn text-white font-bold py-3.5 rounded-xl min-h-[48px]">Book OPD Appointment</button>
+    </div>
+  </div>
+
+  <!-- Hero Header -->
+  <section class="py-16 bg-gradient-to-b from-purple-50 to-[#FAF8FC]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 text-center max-w-3xl space-y-3">
+      <span class="text-xs font-bold text-[#582C83] uppercase tracking-wider bg-purple-100 px-3 py-1 rounded-full">Non-Surgical Medical Protocols</span>
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#1F192F]">Treatments & Services</h1>
+      <p class="text-gray-600 text-sm sm:text-base">Targeted, evidence-based allopathic protocols designed to correct physiological root causes and enable natural conception.</p>
+    </div>
+  </section>
+
+  <!-- Treatments Grid -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- 1. PCOS / PCOD -->
+      <div id="pcos" class="bg-[#FAF8FC] p-8 rounded-3xl border border-purple-100 space-y-4 flex flex-col justify-between">
+        <div class="space-y-3">
+          <span class="px-3 py-1 bg-purple-100 text-[#582C83] text-xs font-bold rounded-full">Female Reproductive Care</span>
+          <h2 class="font-serif font-bold text-2xl text-[#1F192F]">PCOS & PCOD Natural Reversal</h2>
+          <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">Targeted metabolic and insulin regulation to restore natural, healthy ovulation cycles without hormonal hyper-stimulation.</p>
+          <ul class="text-xs text-gray-700 space-y-1.5 pt-2">
+            <li>• Insulin-sensitizing allopathic therapy</li>
+            <li>• Scientific follicular growth monitoring</li>
+            <li>• Ovulation restoration in 2-3 cycles</li>
+          </ul>
+        </div>
+        <button onclick="openAppointmentModal('PCOS Reversal Consultation')" class="w-full gradient-purple-btn text-white text-xs font-bold py-3.5 rounded-xl min-h-[48px] mt-4">Book Consultation</button>
+      </div>
+
+      <!-- 2. Tubal Blockage -->
+      <div id="tubal-block" class="bg-[#FAF8FC] p-8 rounded-3xl border border-purple-100 space-y-4 flex flex-col justify-between">
+        <div class="space-y-3">
+          <span class="px-3 py-1 bg-purple-100 text-[#582C83] text-xs font-bold rounded-full">Non-Surgical Tubal Protocol</span>
+          <h2 class="font-serif font-bold text-2xl text-[#1F192F]">Tubal Blockage Medical Care</h2>
+          <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">Non-surgical therapeutic anti-inflammatory protocols to clear fallopian tube inflammation and localized mucus blockages.</p>
+          <ul class="text-xs text-gray-700 space-y-1.5 pt-2">
+            <li>• Avoids laparoscopy & invasive tubal surgery</li>
+            <li>• Anti-inflammatory micro-vascular regimen</li>
+            <li>• Follow-up HSG patency verification</li>
+          </ul>
+        </div>
+        <button onclick="openAppointmentModal('Tubal Block Consultation')" class="w-full gradient-purple-btn text-white text-xs font-bold py-3.5 rounded-xl min-h-[48px] mt-4">Book Consultation</button>
+      </div>
+
+      <!-- 3. Male Infertility -->
+      <div id="male-infertility" class="bg-[#FAF8FC] p-8 rounded-3xl border border-purple-100 space-y-4 flex flex-col justify-between">
+        <div class="space-y-3">
+          <span class="px-3 py-1 bg-purple-100 text-[#582C83] text-xs font-bold rounded-full">Andrology & Spermatogenesis</span>
+          <h2 class="font-serif font-bold text-2xl text-[#1F192F]">Oligospermia & Sperm Motility</h2>
+          <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">Evidence-based 60 to 90-day spermatogenesis protocol to raise sperm count, active forward motility, and normal morphology.</p>
+          <ul class="text-xs text-gray-700 space-y-1.5 pt-2">
+            <li>• Reduces seminal oxidative stress & DNA damage</li>
+            <li>• Boosts testicular micro-circulation</li>
+            <li>• Noticeable improvement within 60-90 days</li>
+          </ul>
+        </div>
+        <button onclick="openAppointmentModal('Male Sperm Motility Consultation')" class="w-full gradient-purple-btn text-white text-xs font-bold py-3.5 rounded-xl min-h-[48px] mt-4">Book Consultation</button>
+      </div>
+
+      <!-- 4. Azoospermia -->
+      <div id="azoospermia" class="bg-[#FAF8FC] p-8 rounded-3xl border border-purple-100 space-y-4 flex flex-col justify-between">
+        <div class="space-y-3">
+          <span class="px-3 py-1 bg-purple-100 text-[#582C83] text-xs font-bold rounded-full">Specialized Male Care</span>
+          <h2 class="font-serif font-bold text-2xl text-[#1F192F]">Azoospermia Medical Protocol</h2>
+          <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">Thorough endocrinological evaluation (FSH, LH, Testosterone) to activate latent spermatogenesis in non-obstructive cases.</p>
+          <ul class="text-xs text-gray-700 space-y-1.5 pt-2">
+            <li>• Differential diagnosis: Obstructive vs Non-obstructive</li>
+            <li>• Hormonal axis rebalancing therapy</li>
+            <li>• Ethical guidance without rushing to donor sperm</li>
+          </ul>
+        </div>
+        <button onclick="openAppointmentModal('Azoospermia Consultation')" class="w-full gradient-purple-btn text-white text-xs font-bold py-3.5 rounded-xl min-h-[48px] mt-4">Book Consultation</button>
+      </div>
+
+      <!-- 5. Repeated IVF Failure -->
+      <div id="repeated-ivf-failure" class="bg-[#FAF8FC] p-8 rounded-3xl border border-purple-100 space-y-4 flex flex-col justify-between">
+        <div class="space-y-3">
+          <span class="px-3 py-1 bg-purple-100 text-[#582C83] text-xs font-bold rounded-full">Post-IVF Natural Care</span>
+          <h2 class="font-serif font-bold text-2xl text-[#1F192F]">Repeated IVF Failure Support</h2>
+          <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">Restoring endometrial receptivity, uterine artery blood flow, and hormonal equilibrium after unsuccessful IVF attempts.</p>
+          <ul class="text-xs text-gray-700 space-y-1.5 pt-2">
+            <li>• Detailed analysis of prior IVF reports</li>
+            <li>• Endometrial vascularity & thickness enhancement</li>
+            <li>• Conceived naturally even after 3+ failed IVFs</li>
+          </ul>
+        </div>
+        <button onclick="openAppointmentModal('Repeated IVF Failure Consultation')" class="w-full gradient-purple-btn text-white text-xs font-bold py-3.5 rounded-xl min-h-[48px] mt-4">Book Consultation</button>
+      </div>
+
+      <!-- 6. Pregnancy & Antenatal Care -->
+      <div id="pregnancy-care" class="bg-[#FAF8FC] p-8 rounded-3xl border border-purple-100 space-y-4 flex flex-col justify-between">
+        <div class="space-y-3">
+          <span class="px-3 py-1 bg-purple-100 text-[#582C83] text-xs font-bold rounded-full">Antenatal Care</span>
+          <h2 class="font-serif font-bold text-2xl text-[#1F192F]">High-Risk Pregnancy & Antenatal Care</h2>
+          <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">Comprehensive maternal-fetal surveillance from early positive test through delivery, ensuring safe, healthy childbirth.</p>
+          <ul class="text-xs text-gray-700 space-y-1.5 pt-2">
+            <li>• Trimester-by-trimester progesterone support</li>
+            <li>• Ultrasound scans & fetal growth monitoring</li>
+            <li>• Dedicated 24/7 medical emergency guidance</li>
+          </ul>
+        </div>
+        <button onclick="openAppointmentModal('Antenatal Care Consultation')" class="w-full gradient-purple-btn text-white text-xs font-bold py-3.5 rounded-xl min-h-[48px] mt-4">Book Consultation</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#1F192F] text-white py-12 border-t border-purple-900/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 text-center text-xs text-purple-300 space-y-4">
+      <p>Dr. Y.S. Babu Trust Clinic • Ravindra Bharathi School Road, BMPS Road, Prasadampadu, Vijayawada Rural – 521108</p>
+      <p>&copy; 2026 Dr. Y.S. Babu Trust Clinic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Appointment Booking Modal -->
+  <div id="appointment-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden">
+    <div id="modal-backdrop" class="absolute inset-0 bg-[#1F192F]/70 backdrop-blur-sm"></div>
+    <div class="relative bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl z-10">
+      <div class="flex items-center justify-between pb-4 border-b">
+        <h3 class="font-serif font-bold text-xl">Book OPD Appointment</h3>
+        <button id="modal-close-btn" class="p-2" aria-label="Close dialog"><i data-lucide="x" class="w-6 h-6"></i></button>
+      </div>
+      <form class="appointment-form mt-4 space-y-3">
+        <input type="text" name="patientName" required placeholder="Patient Full Name" class="w-full p-3 rounded-xl border text-sm" />
+        <input type="tel" name="phone" required placeholder="Mobile Number" class="w-full p-3 rounded-xl border text-sm" />
+        <button type="submit" class="w-full gradient-purple-btn text-white font-bold py-3.5 rounded-xl min-h-[48px]">Submit via WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

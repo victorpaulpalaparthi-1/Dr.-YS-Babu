@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/clinic-logo.png" />
+
+  <title>About Dr. Y.S. Babu | Senior Gynecologist & Natural Fertility Specialist</title>
+  <meta name="title" content="About Dr. Y.S. Babu | Senior Gynecologist & Natural Fertility Specialist" />
+  <meta name="description" content="Learn about Dr. Yakkati Sudhakar Babu (MBBS, DGO) with 30+ years of clinical excellence in Vijayawada. Pioneer of non-surgical allopathic natural pregnancy protocols." />
+  <link rel="canonical" href="https://drysbabutrustclinic.com/about.html" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#FAF8FC] text-[#1F192F] font-sans relative">
+
+  <!-- Header -->
+  <div class="bg-[#1F192F] text-white text-xs sm:text-sm py-2 px-4 sm:px-8 border-b border-purple-900/40">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex items-center gap-4 text-purple-200 text-xs">
+        <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#A78BFA]"></i> Prasadampadu, Vijayawada Rural</span>
+        <span class="hidden md:flex items-center gap-1.5"><i data-lucide="clock" class="w-3.5 h-3.5 text-[#A78BFA]"></i> Mon - Sat: 9:00 AM - 5:00 PM</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+917095346063" class="text-white hover:text-purple-300 font-medium">+91 70953 46063</a>
+        <a href="https://wa.me/917095346063" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-medium">WhatsApp OPD</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-50 w-full">
+    <nav class="w-full bg-white/80 backdrop-blur-md py-4 border-b border-purple-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#582C83] to-[#3B1C5A] flex items-center justify-center text-white font-serif font-bold text-xl">YSB</div>
+          <div>
+            <span class="font-serif font-bold text-lg sm:text-xl text-[#1F192F] block">Dr. Y.S. Babu</span>
+            <span class="text-[11px] font-semibold text-[#582C83] uppercase block">Trust Clinic • Vijayawada</span>
+          </div>
+        </a>
+
+        <div class="hidden lg:flex items-center gap-6 text-xs sm:text-sm font-semibold text-gray-700">
+          <a href="index.html" class="hover:text-[#582C83]">Home</a>
+          <a href="about.html" class="text-[#582C83] font-bold">About Dr. Babu</a>
+          <a href="treatments.html" class="hover:text-[#582C83]">Treatments</a>
+          <a href="patient-journey.html" class="hover:text-[#582C83]">Patient Journey</a>
+          <a href="success-stories.html" class="hover:text-[#582C83]">Success Stories</a>
+          <a href="faq.html" class="hover:text-[#582C83]">FAQ</a>
+          <a href="contact.html" class="hover:text-[#582C83]">Contact Us</a>
+        </div>
+
+        <div class="hidden lg:flex items-center gap-3">
+          <button onclick="openAppointmentModal('About Dr Babu OPD')" class="gradient-purple-btn text-white text-xs font-bold px-6 py-2.5 rounded-full shadow-lg min-h-[48px]">Book Appointment</button>
+        </div>
+
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-[#1F192F]" aria-label="Toggle Navigation Menu"><i data-lucide="menu" class="w-6 h-6"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="lg:hidden fixed inset-0 z-50 bg-[#1F192F]/60 backdrop-blur-sm hidden">
+    <div class="fixed inset-y-0 right-0 w-full max-w-sm bg-white p-6 flex flex-col justify-between">
+      <div class="space-y-4">
+        <div class="flex items-center justify-between border-b pb-4">
+          <span class="font-serif font-bold text-lg">Dr. Y.S. Babu Clinic</span>
+          <button id="mobile-menu-close" class="p-2" aria-label="Close menu"><i data-lucide="x" class="w-6 h-6"></i></button>
+        </div>
+        <a href="index.html" class="block py-2 font-semibold">Home</a>
+        <a href="about.html" class="block py-2 font-semibold text-[#582C83]">About Dr. Babu</a>
+        <a href="treatments.html" class="block py-2 font-semibold">Treatments</a>
+        <a href="patient-journey.html" class="block py-2 font-semibold">Patient Journey</a>
+        <a href="success-stories.html" class="block py-2 font-semibold">Success Stories</a>
+        <a href="faq.html" class="block py-2 font-semibold">FAQ</a>
+        <a href="contact.html" class="block py-2 font-semibold">Contact Us</a>
+      </div>
+      <button onclick="closeMobileDrawer(); openAppointmentModal();" class="w-full gradient-purple-btn text-white font-bold py-3.5 rounded-xl min-h-[48px]">Book OPD Appointment</button>
+    </div>
+  </div>
+
+  <!-- Hero Banner -->
+  <section class="py-16 bg-gradient-to-b from-purple-50 to-[#FAF8FC]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 text-center max-w-3xl">
+      <span class="text-xs font-bold text-[#582C83] uppercase tracking-wider bg-purple-100 px-3 py-1 rounded-full">Doctor Profile & Mission</span>
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#1F192F] mt-4">Dr. Yakkati Sudhakar Babu</h1>
+      <p class="text-purple-900 font-semibold text-base mt-2">MBBS, DGO • Senior Gynecologist & Natural Fertility Specialist</p>
+      <p class="text-gray-600 text-sm sm:text-base mt-4 leading-relaxed">Pioneering evidence-based allopathic natural pregnancy protocols for over 30 years across Andhra Pradesh and Telangana.</p>
+    </div>
+  </section>
+
+  <!-- Detailed Bio Section -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 grid md:grid-cols-12 gap-12 items-center">
+      <div class="md:col-span-5">
+        <div class="bg-white p-3 rounded-3xl shadow-xl border border-purple-100 overflow-hidden">
+          <img src="/dr-ys-babu.jpg" alt="Dr. Y.S. Babu Infertility Specialist" class="w-full h-[450px] object-cover rounded-2xl" />
+        </div>
+      </div>
+      <div class="md:col-span-7 space-y-6">
+        <h2 class="text-2xl sm:text-3xl font-serif font-bold text-[#1F192F]">30+ Years of Clinical Excellence in Natural Conception</h2>
+        <p class="text-gray-700 text-sm sm:text-base leading-relaxed">
+          Dr. Yakkati Sudhakar Babu is a legendary figure in reproductive medicine. With over three decades of clinical dedication, he pioneered the evidence-based natural pregnancy protocol. His approach zeroes in on root-cause physiological corrections—restoring hormonal harmony, uterine receptivity, and seminal motility through precision allopathic therapy before recommending invasive procedures.
+        </p>
+        
+        <div class="bg-[#FAF8FC] p-6 rounded-2xl border border-purple-100 space-y-2">
+          <h3 class="font-serif font-bold text-lg text-[#582C83]">Our Core Medical Mission</h3>
+          <p class="text-xs sm:text-sm text-gray-700 leading-relaxed">
+            "To provide every desiring couple with honest, compassionate, and scientifically proven natural fertility treatment, making the dream of parenthood achievable without financial strain or unnecessary surgical interventions."
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4">
+          <div class="p-4 bg-purple-50 rounded-2xl text-center">
+            <div class="text-2xl font-serif font-bold text-[#582C83]">30+</div>
+            <div class="text-xs text-gray-600 font-semibold">Years Experience</div>
+          </div>
+          <div class="p-4 bg-purple-50 rounded-2xl text-center">
+            <div class="text-2xl font-serif font-bold text-[#582C83]">15,000+</div>
+            <div class="text-xs text-gray-600 font-semibold">Natural Pregnancies</div>
+          </div>
+          <div class="p-4 bg-purple-50 rounded-2xl text-center col-span-2 sm:col-span-1">
+            <div class="text-2xl font-serif font-bold text-[#582C83]">₹500</div>
+            <div class="text-xs text-gray-600 font-semibold">OPD Consultation Fee</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community & Charitable Work -->
+  <section class="py-16 bg-[#FAF8FC]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 space-y-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-2xl sm:text-3xl font-serif font-bold text-[#1F192F]">Community Service & Trust Work</h2>
+        <p class="text-xs sm:text-sm text-gray-600 mt-2">Beyond clinical consultations, Dr. Y.S. Babu is committed to social medical welfare.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-purple-100 space-y-3">
+          <i data-lucide="heart" class="w-8 h-8 text-[#582C83]"></i>
+          <h3 class="font-serif font-bold text-lg text-[#1F192F]">120+ Rural Awareness Camps</h3>
+          <p class="text-xs text-gray-600 leading-relaxed">Organized free rural fertility & maternal health awareness camps across Krishna and Guntur districts.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-purple-100 space-y-3">
+          <i data-lucide="users" class="w-8 h-8 text-[#582C83]"></i>
+          <h3 class="font-serif font-bold text-lg text-[#1F192F]">Y.S. Babu Charitable Support</h3>
+          <p class="text-xs text-gray-600 leading-relaxed">Free consultations & subsidized diagnostic support for underprivileged couples through Y.S. Babu Charitable Trust.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-purple-100 space-y-3">
+          <i data-lucide="book-open" class="w-8 h-8 text-[#582C83]"></i>
+          <h3 class="font-serif font-bold text-lg text-[#1F192F]">Adolescent Health Seminars</h3>
+          <p class="text-xs text-gray-600 leading-relaxed">Promoter of adolescent reproductive wellness, PCOS education, and cervical cancer awareness seminars.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#1F192F] text-white py-12 border-t border-purple-900/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 text-center text-xs text-purple-300 space-y-4">
+      <p>Dr. Y.S. Babu Trust Clinic • Ravindra Bharathi School Road, BMPS Road, Prasadampadu, Vijayawada Rural – 521108</p>
+      <p>&copy; 2026 Dr. Y.S. Babu Trust Clinic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Appointment Booking Modal -->
+  <div id="appointment-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden">
+    <div id="modal-backdrop" class="absolute inset-0 bg-[#1F192F]/70 backdrop-blur-sm"></div>
+    <div class="relative bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl z-10">
+      <div class="flex items-center justify-between pb-4 border-b">
+        <h3 class="font-serif font-bold text-xl">Book OPD Appointment</h3>
+        <button id="modal-close-btn" class="p-2" aria-label="Close dialog"><i data-lucide="x" class="w-6 h-6"></i></button>
+      </div>
+      <form class="appointment-form mt-4 space-y-3">
+        <input type="text" name="patientName" required placeholder="Patient Full Name" class="w-full p-3 rounded-xl border text-sm" />
+        <input type="tel" name="phone" required placeholder="Mobile Number" class="w-full p-3 rounded-xl border text-sm" />
+        <button type="submit" class="w-full gradient-purple-btn text-white font-bold py-3.5 rounded-xl min-h-[48px]">Submit via WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

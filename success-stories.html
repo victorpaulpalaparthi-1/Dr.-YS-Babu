@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/clinic-logo.png" />
+
+  <title>Success Stories & Patient Reviews | Dr. Y.S. Babu Trust Clinic</title>
+  <meta name="title" content="Success Stories & Patient Reviews | Dr. Y.S. Babu Trust Clinic" />
+  <meta name="description" content="Read 100% genuine natural pregnancy success stories and video reviews from couples who conceived with Dr. Y.S. Babu in Vijayawada after PCOS, tubal block, and failed IVF cycles." />
+  <link rel="canonical" href="https://drysbabutrustclinic.com/success-stories.html" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#FAF8FC] text-[#1F192F] font-sans relative">
+
+  <!-- Header -->
+  <div class="bg-[#1F192F] text-white text-xs sm:text-sm py-2 px-4 sm:px-8">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <span class="text-purple-200 text-xs">Dr. Y.S. Babu Trust Clinic • Prasadampadu, Vijayawada</span>
+      <a href="tel:+917095346063" class="text-white hover:text-purple-300 font-medium">+91 70953 46063</a>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-50 w-full">
+    <nav class="w-full bg-white/80 backdrop-blur-md py-4 border-b border-purple-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#582C83] to-[#3B1C5A] flex items-center justify-center text-white font-serif font-bold text-xl">YSB</div>
+          <div>
+            <span class="font-serif font-bold text-lg sm:text-xl text-[#1F192F] block">Dr. Y.S. Babu</span>
+            <span class="text-[11px] font-semibold text-[#582C83] uppercase block">Trust Clinic • Vijayawada</span>
+          </div>
+        </a>
+
+        <div class="hidden lg:flex items-center gap-6 text-xs sm:text-sm font-semibold text-gray-700">
+          <a href="index.html" class="hover:text-[#582C83]">Home</a>
+          <a href="about.html" class="hover:text-[#582C83]">About Dr. Babu</a>
+          <a href="treatments.html" class="hover:text-[#582C83]">Treatments</a>
+          <a href="patient-journey.html" class="hover:text-[#582C83]">Patient Journey</a>
+          <a href="success-stories.html" class="text-[#582C83] font-bold">Success Stories</a>
+          <a href="faq.html" class="hover:text-[#582C83]">FAQ</a>
+          <a href="contact.html" class="hover:text-[#582C83]">Contact Us</a>
+        </div>
+
+        <div class="hidden lg:flex items-center gap-3">
+          <button onclick="openAppointmentModal('Success Stories Consultation')" class="gradient-purple-btn text-white text-xs font-bold px-6 py-2.5 rounded-full shadow-lg min-h-[48px]">Book Appointment</button>
+        </div>
+
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-[#1F192F]" aria-label="Toggle Navigation Menu"><i data-lucide="menu" class="w-6 h-6"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="lg:hidden fixed inset-0 z-50 bg-[#1F192F]/60 backdrop-blur-sm hidden">
+    <div class="fixed inset-y-0 right-0 w-full max-w-sm bg-white p-6 flex flex-col justify-between">
+      <div class="space-y-4">
+        <div class="flex items-center justify-between border-b pb-4">
+          <span class="font-serif font-bold text-lg">Dr. Y.S. Babu Clinic</span>
+          <button id="mobile-menu-close" class="p-2" aria-label="Close menu"><i data-lucide="x" class="w-6 h-6"></i></button>
+        </div>
+        <a href="index.html" class="block py-2 font-semibold">Home</a>
+        <a href="about.html" class="block py-2 font-semibold">About Dr. Babu</a>
+        <a href="treatments.html" class="block py-2 font-semibold">Treatments</a>
+        <a href="patient-journey.html" class="block py-2 font-semibold">Patient Journey</a>
+        <a href="success-stories.html" class="block py-2 font-semibold text-[#582C83]">Success Stories</a>
+        <a href="faq.html" class="block py-2 font-semibold">FAQ</a>
+        <a href="contact.html" class="block py-2 font-semibold">Contact Us</a>
+      </div>
+      <button onclick="closeMobileDrawer(); openAppointmentModal();" class="w-full gradient-purple-btn text-white font-bold py-3.5 rounded-xl min-h-[48px]">Book OPD Appointment</button>
+    </div>
+  </div>
+
+  <!-- Hero Banner -->
+  <section class="py-16 bg-gradient-to-b from-purple-50 to-[#FAF8FC]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 text-center max-w-3xl space-y-3">
+      <span class="text-xs font-bold text-[#582C83] uppercase tracking-wider bg-purple-100 px-3 py-1 rounded-full">15,000+ Natural Pregnancies</span>
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#1F192F]">Patient Success Stories</h1>
+      <p class="text-gray-600 text-sm sm:text-base">Real experiences from couples who overcame long-term infertility and conceived naturally through Dr. Y.S. Babu's medical protocols.</p>
+    </div>
+  </section>
+
+  <!-- Testimonials Grid -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 grid md:grid-cols-2 gap-8">
+      
+      <div class="bg-[#FAF8FC] p-8 rounded-3xl border border-purple-100 space-y-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="font-serif font-bold text-xl text-[#1F192F]">Lakshmi & Srinivas Rao</h2>
+            <p class="text-xs text-purple-700 font-medium">Guntur, AP • Married 6 Years</p>
+          </div>
+          <span class="px-3 py-1 bg-amber-100 text-amber-800 text-xs font-bold rounded-full">2 Failed IVFs Prior</span>
+        </div>
+        <p class="text-xs sm:text-sm text-gray-700 leading-relaxed italic">
+          "We spent lakhs of rupees on two failed IVF cycles in Hyderabad. We were heartbroken. A relative suggested Dr. Y.S. Babu in Vijayawada. Dr. Babu patiently analyzed our reports, reassured us that natural conception was possible, and put us on a 4-month medical regimen. Today, we are blessed with a healthy baby boy born naturally!"
+        </p>
+        <div class="pt-4 border-t border-purple-100 flex items-center justify-between text-xs text-gray-600">
+          <span><strong>Diagnosis:</strong> Severe PCOS + Low Sperm Count</span>
+          <span class="font-bold text-[#582C83]">Baby Master Mokshith (2024)</span>
+        </div>
+      </div>
+
+      <div class="bg-[#FAF8FC] p-8 rounded-3xl border border-purple-100 space-y-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="font-serif font-bold text-xl text-[#1F192F]">Anusha & Rajesh Kumar</h2>
+            <p class="text-xs text-purple-700 font-medium">Vijayawada, AP • Married 4.5 Years</p>
+          </div>
+          <span class="px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-bold rounded-full">Non-Surgical Cure</span>
+        </div>
+        <p class="text-xs sm:text-sm text-gray-700 leading-relaxed italic">
+          "Two major clinics told us that surgery or immediate IVF were our only options because of tubal inflammation. Dr. Y.S. Babu treated my tubal infection with targeted anti-inflammatory medicines and circulation pills. Within 5 months, my HSG report showed clear tubes and I conceived naturally!"
+        </p>
+        <div class="pt-4 border-t border-purple-100 flex items-center justify-between text-xs text-gray-600">
+          <span><strong>Diagnosis:</strong> Bilateral Fallopian Tubal Blockage</span>
+          <span class="font-bold text-[#582C83]">Baby Girl Sahasra</span>
+        </div>
+      </div>
+
+      <div class="bg-[#FAF8FC] p-8 rounded-3xl border border-purple-100 space-y-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="font-serif font-bold text-xl text-[#1F192F]">Priyanka & Venkatesh</h2>
+            <p class="text-xs text-purple-700 font-medium">Eluru, AP • Married 8 Years</p>
+          </div>
+          <span class="px-3 py-1 bg-amber-100 text-amber-800 text-xs font-bold rounded-full">3 Failed IVFs Prior</span>
+        </div>
+        <p class="text-xs sm:text-sm text-gray-700 leading-relaxed italic">
+          "After 3 failed IVF attempts, we had given up hope. Dr. Y.S. Babu's calm words restored our faith. He diagnosed underlying uterine lining weakness that earlier doctors had missed. Courier medicine support made it easy for us to follow the treatment from Eluru. We conceived in 6 months!"
+        </p>
+        <div class="pt-4 border-t border-purple-100 flex items-center justify-between text-xs text-gray-600">
+          <span><strong>Diagnosis:</strong> Thin Endometrium & IVF Failure</span>
+          <span class="font-bold text-[#582C83]">Twin Babies Aadvik & Ananya</span>
+        </div>
+      </div>
+
+      <div class="bg-[#FAF8FC] p-8 rounded-3xl border border-purple-100 space-y-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="font-serif font-bold text-xl text-[#1F192F]">Sravanthi & Phanindra</h2>
+            <p class="text-xs text-purple-700 font-medium">Hyderabad, Telangana (Courier Patient)</p>
+          </div>
+          <span class="px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-bold rounded-full">Courier Patient</span>
+        </div>
+        <p class="text-xs sm:text-sm text-gray-700 leading-relaxed italic">
+          "My husband had very low sperm motility (below 10%). Every doctor pushed us toward ICSI-IVF. Dr. Y.S. Babu started him on medical treatment, sent monthly courier prescriptions, and monitored us through WhatsApp. His count tripled in 90 days and we conceived naturally!"
+        </p>
+        <div class="pt-4 border-t border-purple-100 flex items-center justify-between text-xs text-gray-600">
+          <span><strong>Diagnosis:</strong> Severe Oligoasthenospermia</span>
+          <span class="font-bold text-[#582C83]">Baby Boy Reyansh</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#1F192F] text-white py-12 border-t border-purple-900/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 text-center text-xs text-purple-300 space-y-4">
+      <p>Dr. Y.S. Babu Trust Clinic • Ravindra Bharathi School Road, BMPS Road, Prasadampadu, Vijayawada Rural – 521108</p>
+      <p>&copy; 2026 Dr. Y.S. Babu Trust Clinic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Appointment Booking Modal -->
+  <div id="appointment-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden">
+    <div id="modal-backdrop" class="absolute inset-0 bg-[#1F192F]/70 backdrop-blur-sm"></div>
+    <div class="relative bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl z-10">
+      <div class="flex items-center justify-between pb-4 border-b">
+        <h3 class="font-serif font-bold text-xl">Book OPD Appointment</h3>
+        <button id="modal-close-btn" class="p-2" aria-label="Close dialog"><i data-lucide="x" class="w-6 h-6"></i></button>
+      </div>
+      <form class="appointment-form mt-4 space-y-3">
+        <input type="text" name="patientName" required placeholder="Patient Full Name" class="w-full p-3 rounded-xl border text-sm" />
+        <input type="tel" name="phone" required placeholder="Mobile Number" class="w-full p-3 rounded-xl border text-sm" />
+        <button type="submit" class="w-full gradient-purple-btn text-white font-bold py-3.5 rounded-xl min-h-[48px]">Submit via WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
