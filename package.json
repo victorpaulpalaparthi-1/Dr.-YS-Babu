@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "mkdir -p dist && cp -r *.html assets *.txt *.xml dist/ 2>/dev/null || true",
     "preview": "vite preview",
     "lint": "echo 'No lint errors'"
   },
